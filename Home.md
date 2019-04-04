@@ -10,7 +10,7 @@ With the Z-Park technology of today, we provide you the best and closest parking
 The solution is to have a system that keeps all the parking spots within a database, and says if they're available or not. The system also gives back the closest parking spot if a request is send. The request will be send by a laser who detects if there is a car infront of the barrier. 
 
 ## Using it
-Follow the [Setup](https://github.com/dmaes/z-park/wiki/Setup)- and [Usage](https://github/com/dmaes/z-park/wiki/Usage)-pages.
+Follow the [Setup](https://github.com/dmaes/z-park/wiki/Setup)- and [Usage](https://github.com/dmaes/z-park/wiki/Usage)-pages.
 
 
 
