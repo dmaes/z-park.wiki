@@ -17,7 +17,7 @@
 * PubSubClient
 
 ## Setting up
-1. Connect all wires and accessoires
+1. Connect all wires and accessoires. [`circuits/arduino.png`](https://github.com/dmaes/z-park/raw/master/circuits/arduino.png) can be a guide, but does not comply with our code (we did not find the right board for our picture). You might need to adapt the code, to the pins used. We also used a RaspberryPi to deliver the needed power.
 2. Install `arduino/arduino.ino` on your Arduino (change connection details according to your setup)
 
 # Raspberry Pi
@@ -32,7 +32,7 @@
 * chromedriver (download a working one from [https://github.com/electron/releases](https://github.com/electron/releases). [chromedriver v3.1.8](https://github.com/electron/electron/releases/download/v3.1.8/chromedriver-v3.1.8-linux-armv7l.zip) works for us).
 
 ## Setting up
-1. Connect button and stepper motor to Pi as shown in [`rpi/setup.png`](https://github.com/dmaes/z-park/raw/master/rpi/setup.png)
+1. Connect button and stepper motor to Pi as shown in [`circuits/rpi.png`](https://github.com/dmaes/z-park/raw/master/circuits/rpi.png)
 2. Make sure your pi can display a GUI (use a screen, X over SSH, VNC, ...)
 
 # Usage
