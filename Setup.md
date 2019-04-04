@@ -6,7 +6,7 @@
 
 ## Raspberry Pi
 ### Hardware
-Raspberry Pi model B2
+* Raspberry Pi model B2
 
 ### Dependencies
 * python3 (including default rpi modules), should be available by default in Raspbian
