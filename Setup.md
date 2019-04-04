@@ -4,16 +4,16 @@
 
 ## Arduino
 ### Hardware
-1. 2 raspberry pi 3 
-2. 1 Arduino 
-3. Laser transmitter and receiver 
-4. 2 Multi coloured leds 
-5. 1 Stepper motor 
-6. A lot of jumper cables
-7. A laptop 
-8. 2 Ultrasonic Sonar Distance Sensors
 
-## Step-by-Step
+1. 1 Arduino 
+2. Laser transmitter and receiver 
+3. 2 Multi coloured leds 
+4. 1 Stepper motor 
+5. A lot of jumper cables
+6. A laptop 
+7. 2 Ultrasonic Sonar Distance Sensors
+
+
 
 ## Raspberry Pi
 ### Hardware
