@@ -1,5 +1,5 @@
 # Welcome to the z-park wiki!
-This is an IoT project for projectweek at the UCLL. 
+This is an IoT project for [UCLL project2 TI](http://onderwijsaanbod.leuven.ucll.be/syllabi/n/MBI31XN.htm). 
 Our project is about creating a Smart Parking. 
 
 ## The Problem 
