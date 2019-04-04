@@ -32,7 +32,7 @@
 * chromedriver (download a working one from [https://github.com/electron/releases](https://github.com/electron/releases). [chromedriver v3.1.8](https://github.com/electron/electron/releases/download/v3.1.8/chromedriver-v3.1.8-linux-armv7l.zip) works for us).
 
 ## Setting up
-1. Connect button and stepper motor to Pi
+1. Connect button and stepper motor to Pi as shown in [`rpi/setup.png`](https://github.com/dmaes/z-park/raw/master/rpi/setup.png)
 2. Make sure your pi can display a GUI (use a screen, X over SSH, VNC, ...)
 
 # Usage
