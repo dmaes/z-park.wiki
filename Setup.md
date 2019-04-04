@@ -5,13 +5,13 @@
 ## Arduino
 ### Hardware
 
-1. 1 Arduino ESP-8266
-2. Laser transmitter and receiver 
-3. 2 Multi coloured leds 
-4. 1 Stepper motor 
-5. A lot of jumper cables
-6. A laptop 
-7. 2 Ultrasonic Sonar Distance Sensors
+* 1 Arduino ESP-8266
+* Laser transmitter and receiver 
+* 2 Multi coloured leds 
+* 1 Stepper motor 
+* A lot of jumper cables
+* A laptop 
+* 2 Ultrasonic Sonar Distance Sensors
 
 
 
