@@ -20,6 +20,18 @@ The solution is to have a system that keeps all the parking spots within a datab
 4. 2 Multi coloured leds 
 5. 1 Stepper motor 
 6. A lot of jumper cables
+7. A laptop 
+8. 2 Ultrasonic Sonar Distance Sensors
+
+## Step-by-Step
+
+
+
+
+
+
+
+
 
 
 
