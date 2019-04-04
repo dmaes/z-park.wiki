@@ -5,7 +5,7 @@
 ## Arduino
 ### Hardware
 
-1. 1 Arduino 
+1. 1 Arduino ESP-8266
 2. Laser transmitter and receiver 
 3. 2 Multi coloured leds 
 4. 1 Stepper motor 
