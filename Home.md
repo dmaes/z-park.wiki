@@ -13,17 +13,7 @@ With the Z-Park technology of to day, we provide you the best and closest parkin
 
 The solution is to have a system that keeps all the parking spots within a database, and says if they're available or not. The system also gives back the closest parking spot if a request is send. The request will be send by a laser who detects if there is a car infront of the barrier. 
 
-## What we used
-1. 2 raspberry pi 3 
-2. 1 Arduino 
-3. Laser transmitter and receiver 
-4. 2 Multi coloured leds 
-5. 1 Stepper motor 
-6. A lot of jumper cables
-7. A laptop 
-8. 2 Ultrasonic Sonar Distance Sensors
-
-## Step-by-Step
+### [Setup](https://github.com/dmaes/z-park/wiki/Setup)
 
 
 
