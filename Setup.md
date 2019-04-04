@@ -3,6 +3,17 @@
 ## Node-RED
 
 ## Arduino
+### Hardware
+1. 2 raspberry pi 3 
+2. 1 Arduino 
+3. Laser transmitter and receiver 
+4. 2 Multi coloured leds 
+5. 1 Stepper motor 
+6. A lot of jumper cables
+7. A laptop 
+8. 2 Ultrasonic Sonar Distance Sensors
+
+## Step-by-Step
 
 ## Raspberry Pi
 ### Hardware
